@@ -1,0 +1,5 @@
+node_modules/
+.env
+memory.db
+auth_info/
+serviceAccountKey.json

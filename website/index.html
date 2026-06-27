@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Haffy AI is a WhatsApp-based AI assistant with memory, voice intelligence, and IoT control."
+    />
+    <title>Haffy AI | Hear. Think. Remember. Control. Speak.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Haffy AI home">
+        <span class="brand-mark">H</span>
+        <span>HAFFY AI</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#demo">Demo</a>
+        <a href="#features">Features</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#stack">Stack</a>
+      </nav>
+      <a class="nav-cta" href="#demo">Try Demo</a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">WhatsApp-native voice AI + memory + IoT</p>
+          <h1>
+            <span>HEAR.</span>
+            <span>THINK.</span>
+            <span>REMEMBER.</span>
+            <span>CONTROL.</span>
+            <span>SPEAK.</span>
+          </h1>
+          <div class="hero-intro">
+            <h2>Meet Haffy AI.</h2>
+            <p>Your Personal AI Assistant.</p>
+          </div>
+          <p class="hero-description">
+            Haffy AI is an intelligent WhatsApp assistant built by Muhammed Hafsal
+            that combines conversational AI, voice understanding, long-term memory,
+            and IoT control into a single platform.
+          </p>
+          <blockquote>
+            "Haffy AI is an AI-powered WhatsApp assistant capable of hearing users,
+            remembering them, speaking naturally, and controlling IoT devices through
+            conversational intelligence."
+          </blockquote>
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="button primary" href="#demo">Try Demo</a>
+            <a class="button secondary" href="#vision">Watch Presentation</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Animated Haffy AI interface preview">
+          <div class="orb-stage">
+            <div class="ai-orb">
+              <span class="orb-core"></span>
+              <span class="orb-ring ring-one"></span>
+              <span class="orb-ring ring-two"></span>
+              <span class="orb-ring ring-three"></span>
+            </div>
+            <div class="signal-card card-top">
+              <span class="signal-dot"></span>
+              Memory synced
+            </div>
+            <div class="signal-card card-right">
+              <span class="signal-dot blue"></span>
+              ESP32 online
+            </div>
+            <div class="signal-card card-bottom">
+              <span class="signal-dot violet"></span>
+              Voice ready
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip reveal" aria-label="Haffy AI statistics">
+        <div><strong>8+</strong><span>Core Features</span></div>
+        <div><strong>Voice AI</strong><span>Enabled</span></div>
+        <div><strong>Memory</strong><span>Long-Term</span></div>
+        <div><strong>IoT</strong><span>Integration</span></div>
+        <div><strong>Real-Time</strong><span>Responses</span></div>
+      </section>
+
+      <section id="demo" class="section-shell split-section">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Live demo</p>
+          <h2>WhatsApp conversations that trigger real intelligence.</h2>
+          <p>
+            Haffy AI listens to text and voice notes, recalls saved context,
+            decides when smart devices should respond, then replies in a natural voice.
+          </p>
+        </div>
+
+        <div class="phone-frame reveal">
+          <div class="phone-top">
+            <span class="avatar">H</span>
+            <div>
+              <strong>Haffy AI</strong>
+              <span>online now</span>
+            </div>
+          </div>
+          <div class="chat-stream" id="chat-stream" aria-live="polite"></div>
+          <div class="phone-input">
+            <span>Message</span>
+            <button type="button" aria-label="Send demo message">Send</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Core capabilities</p>
+          <h2>One assistant for voice, memory, AI, and smart devices.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="glass-card reveal">
+            <span class="feature-icon">MIC</span>
+            <h3>Voice Understanding</h3>
+            <p>Understands WhatsApp voice notes and turns them into actionable intent.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">MEM</span>
+            <h3>Long-Term Memory</h3>
+            <p>Remembers important details like preferences, interests, goals, and projects.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">AI</span>
+            <h3>AI Intelligence</h3>
+            <p>Uses Gemini AI to reason through conversations and produce helpful replies.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">TTS</span>
+            <h3>Voice Replies</h3>
+            <p>Responds naturally with AI-generated speech when the user sends voice.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">WA</span>
+            <h3>WhatsApp Integration</h3>
+            <p>No extra app required. The assistant lives inside the messaging app users know.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">AUTO</span>
+            <h3>Automatic Memory Extraction</h3>
+            <p>Learns useful facts from conversations without forcing manual setup.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">IOT</span>
+            <h3>IoT Control</h3>
+            <p>Controls ESP32 boards, relays, sensors, and smart home devices from chat.</p>
+          </article>
+          <article class="glass-card reveal">
+            <span class="feature-icon">YOU</span>
+            <h3>Personalized Assistant</h3>
+            <p>Adapts responses to each user for a more familiar and useful experience.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="workflow" class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">How Haffy AI works</p>
+          <h2>A complete AI loop from WhatsApp to voice response.</h2>
+        </div>
+        <div class="workflow reveal">
+          <div class="workflow-step">WhatsApp Message</div>
+          <div class="workflow-step">Speech-to-Text</div>
+          <div class="workflow-step">Gemini AI</div>
+          <div class="workflow-step">Memory Engine</div>
+          <div class="workflow-step">IoT Decision Engine</div>
+          <div class="workflow-step">Text-to-Speech</div>
+          <div class="workflow-step">Voice Response</div>
+        </div>
+      </section>
+
+      <section class="section-shell split-section">
+        <div class="voice-panel reveal">
+          <p class="eyebrow">Voice AI</p>
+          <h2>From voice notes to natural conversations.</h2>
+          <ul class="clean-list">
+            <li>Voice Notes</li>
+            <li>Speech Recognition</li>
+            <li>AI Conversations</li>
+            <li>Natural Voice Responses</li>
+            <li>Multilingual Support</li>
+          </ul>
+        </div>
+        <div class="wave-card reveal" aria-label="Animated waveform">
+          <div class="wave-bars">
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span>
+          </div>
+          <div class="voice-status">
+            <strong>Voice note detected</strong>
+            <span>Generating AI voice reply...</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell dual-panels">
+        <article class="glass-panel reveal">
+          <p class="eyebrow">Memory engine</p>
+          <h2>Short-term context and long-term understanding.</h2>
+          <div class="pill-row">
+            <span>Short-Term Memory</span>
+            <span>Long-Term Memory</span>
+            <span>Automatic Extraction</span>
+          </div>
+          <div class="memory-list">
+            <span>User preferences</span>
+            <span>Interests</span>
+            <span>Goals</span>
+            <span>Projects</span>
+            <span>Personal information</span>
+          </div>
+        </article>
+        <article class="smart-home reveal">
+          <p class="eyebrow">IoT control</p>
+          <h2>Talk to your room like it understands you.</h2>
+          <div class="device-grid" aria-label="Smart home device status">
+            <div class="device active"><span></span>Bedroom light</div>
+            <div class="device"><span></span>Fan relay</div>
+            <div class="device active"><span></span>Temperature sensor</div>
+            <div class="device"><span></span>Garage door</div>
+          </div>
+          <div class="command-list">
+            <span>"Turn on bedroom light."</span>
+            <span>"Switch off fan."</span>
+            <span>"Check room temperature."</span>
+            <span>"Open garage door."</span>
+          </div>
+          <p class="supported">Supported: ESP32, relays, sensors, smart home devices.</p>
+        </article>
+      </section>
+
+      <section id="stack" class="section-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Tech stack</p>
+          <h2>Built with practical AI, voice, storage, and embedded tools.</h2>
+        </div>
+        <div class="stack-grid reveal">
+          <div><span>Backend</span><strong>Node.js</strong></div>
+          <div><span>AI</span><strong>Google Gemini</strong></div>
+          <div><span>Speech-to-Text</span><strong>Sarvam Saaras v3</strong></div>
+          <div><span>Text-to-Speech</span><strong>Sarvam Bulbul v3</strong></div>
+          <div><span>Database</span><strong>SQLite</strong></div>
+          <div><span>WhatsApp</span><strong>Baileys</strong></div>
+          <div><span>IoT</span><strong>ESP32</strong></div>
+          <div><span>Audio</span><strong>FFmpeg</strong></div>
+          <div><span>Programming</span><strong>JavaScript</strong></div>
+        </div>
+      </section>
+
+      <section class="section-shell roadmap-section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Roadmap</p>
+          <h2>From assistant prototype to smart home ecosystem.</h2>
+        </div>
+        <div class="roadmap reveal">
+          <div><span>Version 1</span><strong>Text Assistant</strong></div>
+          <div><span>Version 2</span><strong>Voice Assistant</strong></div>
+          <div><span>Version 2.5</span><strong>Memory System</strong></div>
+          <div><span>Version 3</span><strong>AI + IoT Integration</strong></div>
+          <div><span>Version 4</span><strong>Smart Home Ecosystem</strong></div>
+        </div>
+      </section>
+
+      <section id="vision" class="section-shell creator-section">
+        <div class="creator-card reveal">
+          <p class="eyebrow">About the creator</p>
+          <h2>Muhammed Hafsal</h2>
+          <p>
+            AI, IoT, and Embedded Systems Developer. Creator of Haffy AI, focused
+            on Artificial Intelligence, Edge AI, Embedded Systems, and Smart IoT
+            technologies.
+          </p>
+          <div class="contact-links" aria-label="Creator contact links">
+            <a href="mailto:hafsalm50@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/muhammad-hafsal-783bb02b5" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/hafsal8" target="_blank" rel="noreferrer">GitHub</a>
+          </div>
+        </div>
+        <div class="vision-copy reveal">
+          <p class="eyebrow">Vision</p>
+          <h2>AI that understands people and controls environments.</h2>
+          <p>
+            Haffy AI aims to become a next-generation AI assistant capable of
+            understanding users, remembering preferences, speaking naturally, and
+            controlling smart environments through artificial intelligence.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <strong>HAFFY AI</strong>
+        <p>Hear. Think. Remember. Control. Speak.</p>
+      </div>
+      <div class="footer-contact">
+        <p>Created by Muhammed Hafsal. Copyright 2026 Haffy AI. All rights reserved.</p>
+        <div aria-label="Footer contact links">
+          <a href="mailto:hafsalm50@gmail.com">hafsalm50@gmail.com</a>
+          <a href="https://www.linkedin.com/in/muhammad-hafsal-783bb02b5" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com/hafsal8" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
